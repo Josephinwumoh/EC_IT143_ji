@@ -1,0 +1,1 @@
+EXEC dbo.usp_myfc_position_load;

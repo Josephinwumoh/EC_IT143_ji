@@ -1,0 +1,1 @@
+-- Q: How much money has each family member spents?
